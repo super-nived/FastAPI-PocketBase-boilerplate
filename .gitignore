@@ -1,0 +1,35 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+env/
+.envrc
+.venv/
+venv/
+
+# Environment files
+.env
+
+# Coverage / test reports
+.coverage
+coverage.xml
+htmlcov/
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+
+# Editors / tooling
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# PocketBase data (if mounted locally)
+pb_data/
